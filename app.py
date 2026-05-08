@@ -5,7 +5,7 @@ import numpy as np
 # Sayfa yapılandırması
 st.set_page_config(page_title="Spam Mesaj Tespit Sistemi", page_icon="🚫")
 st.title("🚫 SMS/E-posta Spam Tespit Sistemi")
-st.write("Mesajınızı aşağıya yazın, SVM modelimiz spam olup olmadığını analiz etsin.")
+st.write("Mesajınızı aşağıya yazın, Modelimiz spam olup olmadığını analiz etsin.")
 
 # Modeli ve nesneleri yükle
 @st.cache_resource
