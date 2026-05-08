@@ -16,7 +16,7 @@ def load_model():
 data_pack = load_model()
 
 # Kullanıcı girişi
-user_input = st.text_area("Analiz edilecek mesajı giriniz:", placeholder="Örn: Tebrikler! 1000 TL kazandınız...")
+user_input = st.text_area("Analiz edilecek mesajı giriniz:")
 
 if st.button("Analiz Et"):
     if user_input:
