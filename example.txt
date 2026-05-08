@@ -1,0 +1,23 @@
+
+--------------------------- HAM ---------------------------------------------------------------------------------------------------
+
+Günlük Sohbet: "Hey, are we still meeting for coffee at 5? Let me know when you leave the office."
+
+Okul/İş İletişimi: "I'm going to be a bit late for the lecture, can you please take some notes for me? Thanks!"
+
+Basit Onay: "Got it, I'll see you there. Don't forget to bring the documents we talked about."
+
+Ailevi İletişim: "Mom says dinner is ready, come downstairs whenever you finish your homework."
+
+
+--------------------------- SPAM ---------------------------------------------------------------------------------------------------
+Ödül/Çekiliş: "URGENT! You have won a 1-week FREE membership to our prize club! Text 'GO' to 81010 to claim your reward now."
+
+Acil Finansal Uyarı: "Final warning: Your account has a pending balance of £500. Click here to confirm your details or call our office immediately."
+
+Bedava Teklif: "FREE RINGTONE! Reply 'YES' to this message and get your free content. Terms and conditions apply."
+
+Müşteri Hizmetleri Tuzağı: "We tried to contact you regarding your recent win. Call 08000930705 to claim your gift voucher before it expires."
+
+
+-> Data: https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset/data
